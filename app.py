@@ -25,7 +25,7 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 6868"
-MAU_CHU_DAO = "#1F70DC" và "#EE4B3A"  
+MAU_CHU_DAO = "#1F70DC" "#EE4B3A"  
 LOGO = "logo.png"  
 # =====================================================================================
 
