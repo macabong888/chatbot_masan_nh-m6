@@ -25,8 +25,8 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 6868"
-MAU_CHU_DAO = "#1F70DC" và "#EE4B3A"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
-LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
+MAU_CHU_DAO = "#1F70DC" và "#EE4B3A"  
+LOGO = "logo.png"  
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
