@@ -19,8 +19,8 @@ TEN_BOT = "Masanai"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
 LOI_CHAO = "Chào Anh/Chị, em là Masanai, trợ lý AI của Masan Consumer. Em hỗ trợ giải đáp hầu hết các thắc mắc của Anh/Chị."
 CAU_HOI_GOI_Y = [
-    "Có chương trình khuyến mãi gì mới?",
-    "Phí giao hàng là bao nhiêu?",
+    "Tư vấn sản phẩm ",
+    "Kết nối nhân viên ",
     "Đăng ký hội viên có mất phí không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
