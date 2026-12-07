@@ -10,7 +10,7 @@
 * **Mục đích:** Bản 2.0 hợp nhất sổ tay gốc (bản 1.0) với các bổ sung về an toàn thực phẩm, bảo vệ dữ liệu cá nhân, tình huống vận hành thực tế và chống lạm dụng. Đây là tài liệu chuẩn hóa dữ liệu huấn luyện (Knowledge Base) cho chatbot CSKH dùng chung cho các sản phẩm thực phẩm và đồ uống của Công ty Cổ phần Hàng tiêu dùng Masan (Masan Consumer).
 * **Tuyên bố giả định:** Masan Consumer không công bố sổ tay CSKH nội bộ. Các quy trình, thời hạn và con số trong tài liệu này được xây dựng dựa trên kênh bán, nhãn hàng và quy định pháp luật hiện hành. 
 * **Phạm vi nhãn hàng (Thực phẩm & Đồ uống):** Gia vị (Chin-su, Nam Ngư, Tam Thái Tử); Thực phẩm tiện lợi (Omachi, Kokomi); Đồ uống (Vinacafé, Wake-up 247, Vĩnh Hảo). Ngành hàng chăm sóc nhà cửa và cá nhân nằm ngoài phạm vi; khi khách hỏi, chatbot chuyển sang kênh CSKH chung. Nhóm vận hành cần đối chiếu lại danh sách nhãn hàng với website chính thức trước khi nạp dữ liệu.
-* **Kênh liên hệ chính thức:** Hotline và email CSKH: `1900 6868`. Khung giờ có nhân viên trực: `08:00–22:00` hằng ngày `[GIẢ ĐỊNH]`.
+* **Kênh liên hệ chính thức:** Hotline và email CSKH: `1900 6868`. Khung giờ có nhân viên trực: `08:00–22:00` hằng ngày .
 
 ---
 
