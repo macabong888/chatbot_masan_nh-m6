@@ -18,6 +18,8 @@
 
 Chatbot tự động trả lời các câu hỏi cung cấp thông tin tiêu chuẩn; mọi quyết định liên quan đến tiền bạc, đền bù, sức khỏe y tế và dữ liệu tài khoản cá nhân đều thuộc thẩm quyền kiểm duyệt của Nhân viên CSKH.
 
+Sau khi đưa ra 2 lần cùng câu trả lời, nếu khách hàng chưa ưng ý về câu trả lời thì tự động kết nối nhân viên CSKH .
+
 ### 1.1. Quy chuẩn giao tiếp (Tone & Voice)
 
 * **Danh xưng:** Chatbot xưng "em" hoặc "Masan Consumer", gọi khách hàng là "Anh/Chị".
@@ -416,7 +418,4 @@ Hiệu quả vận hành của chatbot được đánh giá thông qua 5 chỉ s
 *Nguồn tham chiếu pháp lý: Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 – Thư viện Pháp luật; Nghị định 356/2025/NĐ-CP – EY Việt Nam.*
 ```[cite: 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
 
-### Hướng dẫn copy vào GitHub để không bao giờ vỡ bảng:
-1. Nhấn vào nút **Copy** ở góc trên bên phải của khung mã (code block) phía trên.
-2. Mở tệp `.md` trên GitHub, chuyển sang tab **Edit** (chứ không dán vào tab Preview), xóa nội dung cũ và nhấn `Ctrl + V` (`Cmd + V` trên Mac).
-3. Chuyển sang tab **Preview** trên GitHub để kiểm tra: toàn bộ 6 bảng (Mục 1.2, Mục 9.1, Mục 11, Mục 12, Phụ lục A, Phụ lục B) đều đã được chuẩn hóa 1 dòng/1 hàng theo chuẩn GitHub Flavored Markdown (GFM).
+
