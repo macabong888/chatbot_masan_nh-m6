@@ -400,7 +400,7 @@ Hiệu quả vận hành của chatbot được đánh giá thông qua 5 chỉ s
 
 | Nội dung cần xác nhận | Giá trị giả định đang áp dụng | Mục tham chiếu |
 | :--- | :--- | :--- |
-| Hotline, email CSKH chính thức | Hotline `1900 6868` (cần xác nhận thêm email chính thức trên website/bao bì sản phẩm) | Thông tin tài liệu |
+| Hotline, email CSKH chính thức | Hotline `1900 6868` , email masancskh@gmail.com | Thông tin tài liệu |
 | Khung giờ có nhân viên CSKH trực | 08:00–22:00 hằng ngày | Thông tin tài liệu, Mục 9 |
 | Thời gian sử dụng tương ớt sau khi mở nắp | 1–2 tháng, bảo quản ngăn mát tủ lạnh | Mục 2 |
 | Thời gian xử lý đóng gói đơn hàng online | 24–48 giờ làm việc | Mục 3 |
